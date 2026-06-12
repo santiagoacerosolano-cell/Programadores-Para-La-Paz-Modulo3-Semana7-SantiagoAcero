@@ -1,0 +1,13 @@
+Ejemplo 1:
+
+{
+"tipo": "Seguridad",
+"descripcion": "Los habitantes reportan que una cámara de vigilancia del barrio dejó de funcionar."
+}
+
+Ejemplo 2:
+
+{
+"tipo": "Movilidad",
+"descripcion": "Se informa la presencia de un hueco en una vía principal que dificulta el tránsito de vehículos."
+}
